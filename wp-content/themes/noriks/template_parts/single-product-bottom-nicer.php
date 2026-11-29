@@ -1918,28 +1918,12 @@ $red_faq = array(
 $is_kneeheat = ( function_exists('noriks_is_type') && noriks_is_type('kneeheat') );
 $kneeheat_faq = array(
   array(
-    'questioon' => 'Cum funcționează de fapt dispozitivul?',
-    'answer'    => 'Căldura de până la <strong>42 °C</strong> dilată vasele de sânge și facilitează fluxul de sânge către țesutul mai profund. Compresia ritmică cu aer împinge lichidul acumulat și readuce sânge proaspăt, iar vibrațiile de <strong>60 Hz</strong> eliberează rigiditatea din jurul articulației. Toate cele trei terapii funcționează simultan.',
-  ),
-  array(
-    'questioon' => 'Pentru ce probleme este destinat?',
-    'answer'    => 'Pentru probleme cronice, apărute treptat — un genunchi rigid, dureros sau umflat, care apare odată cu vârsta și efortul. În cazul unei leziuni recente, al unei operații recente sau al tulburărilor de circulație, consultați mai întâi medicul.',
-  ),
-  array(
     'questioon' => 'Cât durează o ședință?',
     'answer'    => '<strong>12 minute.</strong> Dispozitivul pornește cu un singur buton și se oprește singur la finalul ședinței.',
   ),
   array(
-    'questioon' => 'Când se simte diferența?',
-    'answer'    => 'Mulți simt că genunchiul este mai relaxat încă după prima ședință. O schimbare mai vizibilă apare de obicei după <strong>7–14 zile</strong> de utilizare zilnică.',
-  ),
-  array(
     'questioon' => 'Îl pot folosi pe ambii genunchi?',
-    'answer'    => 'Da. Manșeta se potrivește la piciorul stâng și la cel drept — dacă vă supără amândoi, porniți câte o ședință pe fiecare.',
-  ),
-  array(
-    'questioon' => 'Prin ce diferă de un dispozitiv TENS sau de o pernă termică?',
-    'answer'    => 'TENS acoperă semnalul durerii, iar perna termică încălzește doar suprafața și se răcește în câteva minute. KneeHeat îmbină căldura de durată, compresia și vibrațiile pentru a acționa asupra țesutului mai profund.',
+    'answer'    => 'Da. Manșeta se potrivește la piciorul stâng și la cel drept.',
   ),
   array(
     'questioon' => 'Trebuie încărcat?',

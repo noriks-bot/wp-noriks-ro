@@ -130,12 +130,6 @@ function noriks_manuals_list() {
             'sub'   => 'Pentru somnul pe o parte: menține genunchii și șoldurile în linie, cu o bandă reglabilă care o ține pe loc toată noaptea.',
         ),
         array(
-            'file'  => 'noriks-kneeheat.pdf',
-            'sku'   => 'NORIKS-KNEEHEAT',
-            'title' => 'NORIKS KneeHeat — încălzire, compresie și masaj pentru genunchi',
-            'sub'   => 'Trei terapii într-o singură ședință: căldură până la 42 °C, compresie cu aer și vibrații de 60 Hz. Ședința durează 12 minute.',
-        ),
-        array(
             'file'  => 'noriks-mamafit.pdf',
             'sku'   => 'NORIKS-SLIM-2',
             'title' => 'NORIKS MamaFit — chiloți compresivi postnatali 360°',

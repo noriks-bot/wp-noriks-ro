@@ -546,7 +546,7 @@ $is_mixed_bundle = has_term( array( 'seturi', 'seturi-tricouri-si-boxeri', 'orto
 
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('kneeheat', $current_product_id) ): ?>
 
-                <strong>NORIKS KneeHeat</strong> este o manșetă pentru genunchi care îmbină trei terapii într-o singură ședință: căldură de până la 42 °C, compresie cu aer și masaj prin vibrații de 60 Hz. Căldura dilată vasele de sânge și facilitează fluxul de sânge către țesutul mai profund, compresia ritmică împinge lichidul acumulat, iar vibrațiile eliberează rigiditatea din jurul articulației.<br><br>Ședința durează 12 minute și pornește cu un singur buton — fără aplicație, fără setări și fără cablu. Aveți la dispoziție 3 niveluri de căldură și 3 moduri de vibrație, așa că adaptați intensitatea la ziua și la simptomele dumneavoastră.<br><br>Manșeta are o formă ergonomică și se fixează cu benzi reglabile; se potrivește la genunchiul stâng și la cel drept, iar în pachet se află și o bandă de prelungire pentru circumferințe mai mari. Materialul de lângă piele este moale și respirabil.<br><br>Dispozitivul se încarcă prin cablul USB-C inclus, iar o încărcare ajunge pentru mai multe ședințe. Primiți 2 ani garanție de înlocuire.
+                <strong>NORIKS KneeHeat</strong> este o manșetă pentru genunchi cu încălzire de până la 42 °C și masaj prin vibrații de 60 Hz.<br><br>Programul durează 12 minute și pornește cu un singur buton — fără aplicație, fără setări și fără cablu. Aveți la dispoziție 3 niveluri de căldură și 3 moduri de vibrație.<br><br>Manșeta are o formă ergonomică și se fixează cu benzi reglabile; se potrivește la genunchiul stâng și la cel drept, iar în pachet se află și o bandă de prelungire pentru circumferințe mai mari. Materialul de lângă piele este moale și respirabil.<br><br>Dispozitivul se încarcă prin cablul USB-C inclus, iar o încărcare ajunge pentru mai multe ședințe. Primiți 2 ani garanție de înlocuire.
 
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('red', $current_product_id) ): ?>
 
@@ -973,7 +973,6 @@ Fără birocrație, fără stres – rezolvăm totul în câteva clicuri. </p>
         'tradesman' => array( 'noriks-tradesman.pdf', 'NORIKS Tradesman — șosete de lucru cu pernuță și susținere a bolții plantare' ),
         'bowl' => array( 'noriks-bowl.pdf', 'NORIKS Bowl — castron ortopedic pentru câini cu înclinare de 15°' ),
         'cloud' => array( 'noriks-cloud.pdf', 'NORIKS Cloud — pernă ortopedică între genunchi' ),
-        'kneeheat' => array( 'noriks-kneeheat.pdf', 'NORIKS KneeHeat — încălzire, compresie și masaj pentru genunchi' ),
         'mamafit' => array( 'noriks-mamafit.pdf', 'NORIKS MamaFit — chiloți compresivi postnatali 360°' ),
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — pernă pentru tot corpul în formă de S' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — sticlă pentru apă cu hidrogen, cu electroliză PEM' ),
