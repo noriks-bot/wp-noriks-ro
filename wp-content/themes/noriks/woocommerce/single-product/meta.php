@@ -1060,6 +1060,8 @@ Fără birocrație, fără stres – rezolvăm totul în câteva clicuri. </p>
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — pernă pentru tot corpul în formă de S' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — sticlă pentru apă cu hidrogen, cu electroliză PEM' ),
         'winecooler' => array( 'noriks-winecooler.pdf', 'NORIKS WineCooler — răcitor de vin cu turnător' ),
+        'shiftclog' => array( 'noriks-shiftclog.pdf', 'NORIKS ShiftClog — saboți de lucru cu talpă moale' ),
+        'shapeshorts' => array( 'noriks-shapeshorts.pdf', 'NORIKS ShapeShorts — boxeri de compresie cu talie înaltă pentru bărbați' ),
     );
     $noriks_manual = null;
     if ( function_exists('noriks_is_type') ) {

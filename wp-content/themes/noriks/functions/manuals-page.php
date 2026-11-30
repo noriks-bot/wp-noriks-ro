@@ -159,6 +159,18 @@ function noriks_manuals_list() {
             'title' => 'NORIKS WineCooler — răcitor de vin cu turnător',
             'sub'   => 'Baston din oțel inoxidabil care răcește sticla din interior și toarnă fără să picure.',
         ),
+        array(
+            'file'  => 'noriks-shiftclog.pdf',
+            'sku'   => 'NORIKS-CLOGS',
+            'title' => 'NORIKS ShiftClog — saboți de lucru cu talpă moale',
+            'sub'   => 'Talpă groasă și moale, amortizare la călcâi și profil antiderapant pentru toată ziua.',
+        ),
+        array(
+            'file'  => 'noriks-shapeshorts.pdf',
+            'sku'   => 'NORIKS-SHORTS-2',
+            'title' => 'NORIKS ShapeShorts — boxeri de compresie cu talie înaltă pentru bărbați',
+            'sub'   => 'Compresie țintită pe talie și abdomen, talie înaltă cu ranforsări, material fără cusături.',
+        ),
     );
 }
 
