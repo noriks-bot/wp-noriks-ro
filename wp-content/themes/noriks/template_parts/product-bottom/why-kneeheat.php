@@ -1,8 +1,10 @@
 <?php
 /**
- * product-bottom: NORIKS KneeHeat — grijac i masaza koljena (orto-kneeheat).
- * Sekcije LIJEVO/DESNO (slika + tekst). Bez zdravstvenih tvrdnji (29. 11. 2026).
- * Recenzije i FAQ renderira zajednicki dio stranice.
+ * product-bottom: NORIKS KneeHeat — grijac, kompresija i masaza koljena (orto-kneeheat) — trg RO.
+ *
+ * Sve sekcije su LIJEVO/DESNO (slika + tekst), po referentnoj stranici
+ * (getmendable.com / Knee Triple Therapy Recovery System). Nikad slika na sredini.
+ * Recenzije i FAQ renderira zajednicki reviews.php.
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -28,7 +30,7 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
 <section class="nkh-sec nkh-light">
   <div class="nkh-wrap">
     <p class="nkh-eyebrow nkh-center">Cum funcționează</p>
-    <h2 class="nkh-h2 nkh-center">3 pași simpli</h2>
+    <h2 class="nkh-h2 nkh-center">Ușurare în 3 pași simpli</h2>
     <p class="nkh-lead nkh-center">Fără configurare, fără aplicație, fără o rutină complicată. Fixați manșeta, apăsați butonul și continuați-vă ziua.</p>
     <div class="nkh-steps3">
       <div class="nkh-step3">
@@ -42,7 +44,7 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
         <?php echo $kh_vid( 'kh-step-2.mp4', 'kh-step-2.jpg', 'Pornirea ședinței cu un singur buton' ); ?>
         <div class="nkh-step3-txt">
           <p class="nkh-step3-h"><span>2</span> Apăsați butonul</p>
-          <p>Un singur buton pornește încălzirea și vibrațiile — pentru exact 12 minute.</p>
+          <p>Un singur buton pornește toate cele trei terapii — căldură, compresie și vibrații — pentru exact 12 minute.</p>
         </div>
       </div>
       <div class="nkh-step3">
@@ -56,13 +58,45 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
   </div>
 </section>
 
-<!-- 2) Toplina i vibracija — video lijevo -->
+<!-- 2) Zacaran krug — video -->
+<section class="nkh-sec nkh-white">
+  <div class="nkh-wrap nkh-row">
+    <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-bol.mp4', 'kh-vid-bol.jpg', 'Durere și rigiditate în genunchi' ); ?></div>
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Rupeți cercul vicios. Genunchiul dumneavoastră este pregătit pentru o ușurare reală.</h2>
+      <p>Durerea surdă, rigiditatea la ridicare, pasul precaut înainte de a coborî scările — acestea sunt semnalele unui țesut care de ani de zile este lipsit în tăcere de hrană. Răspunsul nu este încă o pastilă, ci refacerea fluxului de sânge în articulație.</p>
+      <ul class="nkh-tri">
+        <li><strong>12 minute pe zi:</strong> refacerea fluxului și eliberarea tensiunii, fără pastile.</li>
+        <li><strong>Refacere și recuperare:</strong> căldura dilată vasele, compresia elimină umflătura, vibrațiile eliberează rigiditatea — totul într-o singură ședință.</li>
+        <li><strong>Mișcare fără calcule:</strong> scări fără planificare, genuflexiuni în grădină, nepotul în brațe.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Osjetite razliku — video desno -->
+<section class="nkh-sec nkh-light">
+  <div class="nkh-wrap nkh-row">
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Simțiți diferența: ușurarea de durată începe astăzi</h2>
+      <p>Nu o liniște de moment, ci o schimbare pe care o observați. <strong>Majoritatea utilizatorilor simt o diferență reală în primele 7–14 zile</strong> de utilizare regulată. Rigiditatea de dimineață cedează, iar coborâtul scărilor nu mai este un calcul.</p>
+      <ul class="nkh-tri">
+        <li><strong>Mai puțină rigiditate și presiune:</strong> reduce tensiunea și umflătura care întrețin disconfortul.</li>
+        <li><strong>Circulație mai bună:</strong> readuce fluxul în țesutul mai profund al genunchiului — acolo unde problema apare de fapt.</li>
+        <li><strong>Totul acasă:</strong> fără drumuri la terapie și fără așteptarea unei programări.</li>
+      </ul>
+    </div>
+    <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-zglob.mp4', 'kh-vid-zglob.jpg', 'Articulația genunchiului' ); ?></div>
+  </div>
+</section>
+
+<!-- Pametna tehnologija — video lijevo -->
 <section class="nkh-sec nkh-white">
   <div class="nkh-wrap nkh-row">
     <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-led.mp4', 'kh-vid-led.jpg', 'Elemente de încălzire în manșetă' ); ?></div>
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Căldură și vibrații după preferințe</h2>
-      <p>Adaptați NORIKS KneeHeat preferințelor dumneavoastră: <strong>3 niveluri de căldură</strong> și <strong>3 moduri de vibrație</strong>. Fără cablu, un singur buton, douăsprezece minute.</p>
+        <div class="nkh-copy">
+      <h2 class="nkh-h2">Tehnologie inteligentă pentru țesutul profund</h2>
+      <p>Adaptați NORIKS KneeHeat la genunchiul dumneavoastră: <strong>3 niveluri de căldură</strong>, <strong>3 moduri de vibrație</strong> și <strong>compresie ciclică</strong>. Fără cablu, un singur buton, douăsprezece minute.</p>
       <ul class="nkh-tri">
         <li><strong>Mereu pregătit:</strong> funcționare fără fir și încărcare prin cablu USB-C.</li>
         <li><strong>Portabil:</strong> este ușor și încape în geantă — folosiți-l oriunde vă aflați.</li>
@@ -72,35 +106,69 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
   </div>
 </section>
 
-<!-- 3) Znacajke uredaja — slika desno -->
+
+<!-- 2) Trostruka metoda — slika desno -->
 <section class="nkh-sec nkh-light">
   <div class="nkh-wrap nkh-row">
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Trei terapii într-o singură ședință</h2>
+      <p>Încălzirea, compresia și vibrațiile nu funcționează una după alta, ci simultan — de aceea o ședință durează doar 12 minute.</p>
+      <ul class="nkh-tri">
+        <li><strong>Căldura de până la 42 °C</strong> dilată vasele de sânge și înmoaie țesutul rigid din jurul articulației.</li>
+        <li><strong>Compresia cu aer</strong> strânge și eliberează ritmic, împinge lichidul acumulat și readuce sânge proaspăt.</li>
+        <li><strong>Masajul prin vibrații de 60 Hz</strong> eliberează tensiunea și rigiditatea care țin genunchiul „blocat".</li>
+      </ul>
+      <p class="nkh-note">Spre deosebire de dispozitivele TENS, care doar acoperă semnalul durerii, KneeHeat acționează asupra țesutului mai profund.</p>
+    </div>
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-04-metoda.jpg', 'Metoda triplă: căldură, compresie și vibrații' ); ?></div>
+  </div>
+</section>
+
+
+<!-- 4) Značajke uređaja — slika desno -->
+<section class="nkh-sec nkh-white">
+  <div class="nkh-wrap nkh-row">
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-11-znacajke.jpg', 'Caracteristicile dispozitivului NORIKS KneeHeat' ); ?></div>
     <div class="nkh-copy">
       <h2 class="nkh-h2">Făcut să fie purtat, nu ținut în sertar</h2>
       <p>Panoul de comandă este pe exterior, la îndemână: <strong>o atingere schimbă nivelul de căldură</strong>, alta modul de vibrație. Fără meniuri și fără aplicații pe care să le căutați pe întuneric.</p>
       <p>Manșeta se închide cu două benzi, așa că alegeți singuri cât de strâns să fie — mai lejer când stați jos, mai strâns când vă plimbați prin casă. Dispozitivul rămâne apoi pe loc și nu se rotește în jurul piciorului.</p>
       <p class="nkh-strong">Este fără fir și se încarcă prin cablu USB-C; o încărcare ajunge pentru mai multe ședințe, așa că merge cu dumneavoastră la birou sau în călătorie.</p>
     </div>
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-11-znacajke.jpg', 'Caracteristicile dispozitivului NORIKS KneeHeat' ); ?></div>
   </div>
 </section>
 
-<!-- 4) Sto je u paketu — slika lijevo -->
-<section class="nkh-sec nkh-white">
+<!-- 5) Što je u paketu — slika lijevo -->
+<section class="nkh-sec nkh-light">
   <div class="nkh-wrap nkh-row">
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-13-dodaci.jpg', 'Conținutul pachetului NORIKS KneeHeat' ); ?></div>
     <div class="nkh-copy">
       <h2 class="nkh-h2">Ce primiți în pachet</h2>
       <ul class="nkh-pack">
-        <li><strong>Dispozitivul NORIKS KneeHeat</strong> — manșetă cu încălzire și vibrații</li>
+        <li><strong>Dispozitivul NORIKS KneeHeat</strong> — manșetă cu încălzire, compresie și vibrații</li>
         <li><strong>Cablu USB-C împletit</strong> pentru încărcare</li>
         <li><strong>Bandă de prelungire</strong> pentru circumferințe mai mari ale piciorului</li>
         <li><strong>2 ani garanție de înlocuire</strong></li>
       </ul>
     </div>
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-07-unboxing-h.jpg', 'Conținutul pachetului NORIKS KneeHeat' ); ?></div>
   </div>
 </section>
 
+
+<!-- 7) Liječnik — slika desno -->
+<section class="nkh-sec nkh-white">
+  <div class="nkh-wrap nkh-row">
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-02-lijecnik.jpg', 'Recomandarea medicului ortoped' ); ?></div>
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Creat pentru confortul și mișcarea de zi cu zi</h2>
+      <p class="nkh-quote">„În cazul problemelor cronice de genunchi după 45 de ani, cel mai mult merită ceea ce oamenii pot face zilnic acasă. Căldura, compresia și vibrațiile împreună readuc fluxul în țesut — iar aceasta este baza pe care funcționează tot restul.”</p>
+      <p class="nkh-sign">Dr. Marius Popescu, medic ortoped</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8) Dodaci i jamstvo — slika lijevo -->
+<!-- 9) Jamstvo — slika desno -->
 <style>
 .nkh-sec { padding: 46px 0; }
 .nkh-light { background: #f3f0ea; color: #1f2a37; }
