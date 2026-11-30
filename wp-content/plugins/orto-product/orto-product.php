@@ -2307,7 +2307,7 @@ function gck_render_bundle_selector() {
                     <?php endfor; ?>
                     <?php // NORIKS ShapeShorts (Dejan 30.11.2026): pod izbirnikom velikosti napis, kaj pomenijo cm (obseg boka).
                     if ( $gck_pass['group'] === null && has_term( 'orto-shapeshorts', 'product_cat', $product_id ) ) : ?>
-                        <div class="gck-obseg-hint" style="font-size: 13px; line-height: 1.3; color: #555; margin: 6px 0 2px;"><strong>Cifrele de lângă mărime (ex. 64 – 76 cm) = circumferința șoldurilor în cm.</strong> Măsurați-vă șoldurile cu un centimetru de croitorie, în partea cea mai lată, și alegeți mărimea în al cărei interval se încadrează rezultatul. Exemplu: șolduri de 80 cm → M-L.</div>
+                        <div class="gck-obseg-hint" style="font-size: 13px; line-height: 1.3; color: #555; margin: 6px 0 2px;"><strong>Cifrele de lângă mărime = circumferința șoldurilor în cm.</strong> Măsurați șoldurile în partea cea mai lată și alegeți mărimea în al cărei interval vă încadrați. Ex. 80 cm → M-L.</div>
                     <?php endif; ?>
                     <?php endforeach; ?>
                     <?php endif; /* $gck_shgifts vs SHBOX/normal render */ ?>
