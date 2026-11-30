@@ -224,6 +224,23 @@ $is_mixed_bundle = has_term( array( 'seturi', 'seturi-tricouri-si-boxeri', 'orto
 <!-- my thre icons content -->
 
 
+<?php if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) : // ShiftClog: ikone klomp namesto ikon oblacil (pristajanje/zracnost), kot HR
+  $nsc_ik = get_template_directory_uri() . '/img/shiftclog/'; ?>
+<div class="features">
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-1.svg' ); ?>" alt="">
+      <p>Talpă moale</p>
+    </div>
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-2.svg' ); ?>" alt="">
+      <p>Vârf lat</p>
+    </div>
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-3.svg' ); ?>" alt="">
+      <p>Talpă antiderapantă</p>
+    </div>
+  </div>
+<?php else : ?>
 <div class="features">
     <div class="feature-card">
       <img src="<?php echo get_field("singlepp_icon_img1","option"); ?>" alt="Perfect Fit">
@@ -238,6 +255,7 @@ $is_mixed_bundle = has_term( array( 'seturi', 'seturi-tricouri-si-boxeri', 'orto
        <p><?php echo get_field("singlepp_icon_t3","option"); ?></p>
     </div>
   </div>
+<?php endif; // shiftclog ?>
 
 
 <style>
@@ -520,6 +538,10 @@ $is_mixed_bundle = has_term( array( 'seturi', 'seturi-tricouri-si-boxeri', 'orto
 
                 <strong>NORIKS Slim</strong> sunt chiloți modelatori cu talie înaltă. Banda lată trece încrucișat peste abdomen și continuă pe șolduri și pe spate, așa că presiunea este distribuită în jurul întregii talii, nu strânsă pe o singură linie.<br><br>Abdomenul este netezit, talia pare mai subțire, iar hainele cad mai drept — fără pliuri deasupra pantalonilor și fără margine care se vede sub rochie.<br><br>Tricotajul este subțire, moale și respirabil, cu inserții elastice din plasă și inserție din bumbac. Chiloții nu se rulează în jos și nu alunecă în timpul zilei, așa că îi îmbrăcați dimineața și uitați de ei până seara.<br><br>Sunt disponibili în șase culori (negru, culoarea pielii, bleumarin, lila, fucsia și prună) și în mărimi de la XS la 5XL. Alegeți mărimea după circumferința taliei; dacă sunteți între două mărimi, alegeți-o pe cea mai mare.
 
+         <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
+
+                <?php global $product; $noriks_p = ( $product instanceof WC_Product ) ? $product : wc_get_product( get_the_ID() ); echo $noriks_p ? wp_kses_post( wpautop( $noriks_p->get_description() ) ) : ''; ?>
+
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ): ?>
 
                 NORIKS Tradesman sunt șosete de lucru groase din bambus pentru toți cei care stau și merg toată ziua în bocanci de lucru – pe șantier, în depozit, în atelier sau afară, iarna. Pernuța moale amortizează fiecare pas pe beton și pe pământul înghețat, călcâiul și degetele întărite fac față bocancilor rigizi, iar banda pentru arcadă și manșeta dublă țin șoseta pe loc toată tura.<br><br><strong>Compoziție:</strong> 56 % lyocell din bambus, 38 % nailon, 6 % elastan – rezistă natural la mirosurile neplăcute, absorb umezeala și sunt foarte moi pe piele. <strong>Construcție:</strong> susținere a gleznei la 360°, bandă pentru arcadă, pernuță, ventilație din plasă, manșetă dublă cu buclă de tras, călcâi întărit. Înălțime: clasică, aproximativ 18 cm de la călcâi până la margine.<br><br><strong>Mărimi (număr de pantof EU):</strong> 39–42, 43–45, 46–49. Culoare: negru. <strong>Întreținere:</strong> spălați la rece, uscați la aer.<br><br>Cu NORIKS aveți 30 de zile pentru returnarea banilor, livrare gratuită peste 350 lei și plata ramburs.
@@ -757,6 +779,34 @@ $is_mixed_bundle = has_term( array( 'seturi', 'seturi-tricouri-si-boxeri', 'orto
             <p style="margin:14px 0 0;line-height:1.6;"><strong>Cum să vă măsurați:</strong> înfășurați centimetrul în jurul părții celei mai înguste a trunchiului, puțin deasupra buricului. Centimetrul trebuie să fie orizontal și lipit de corp, dar nu strâns.</p>
           </div>
 
+    <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
+
+          <div class="noriks-size">
+            <p style="margin:0 0 14px;line-height:1.6;">Alegeți mărimea după <strong>numărul de pantof (EU)</strong>. Saboții sunt unisex.</p>
+            <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead>
+                <tr style="background:#a9683f;color:#fff;">
+                  <th style="padding:9px 8px;text-align:left;">Mărime</th>
+                  <th style="padding:9px 8px;text-align:left;">Număr pantof (EU)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <?php foreach ( noriks_shiftclog_sizes() as $i => $r ) :
+                  $bg = ( $i % 2 ) ? '#fdf8f5' : '#fff'; ?>
+                  <tr style="background:<?php echo $bg; ?>;border-bottom:1px solid #eee;">
+                    <?php foreach ( $r as $j => $c ) : ?>
+                    <td style="padding:9px 8px;<?php echo $j ? '' : 'font-weight:700;white-space:nowrap;'; ?>"><?php echo esc_html( $c ); ?></td>
+                    <?php endforeach; ?>
+                  </tr>
+                <?php endforeach; ?>
+              </tbody>
+            </table>
+            </div>
+            <p style="margin:12px 0 0;line-height:1.6;">Sunteți între două mărimi? Luați-o pe cea mai mare.</p>
+            <p style="margin:14px 0 0;line-height:1.6;">Dacă mărimea nu vi se potrivește, aveți 30 de zile pentru returnare sau schimb.</p>
+          </div>
+
     <?php elseif( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ): ?>
 
           <div class="noriks-size">
@@ -873,7 +923,7 @@ $is_mixed_bundle = has_term( array( 'seturi', 'seturi-tricouri-si-boxeri', 'orto
 
 
     <!-- 3 - savjeti za pranje--> <!-- ascuns si pentru kidsnest -->
-    <?php if ( ( ! ( function_exists('noriks_is_type') && ( noriks_is_type('ortopas', $current_product_id) || noriks_is_type('bunion', $current_product_id) || noriks_is_type('fisiorest', $current_product_id) || noriks_is_type('norikshers', $current_product_id) || noriks_is_type('kidsnest', $current_product_id) || noriks_is_type('ortopedski-jastuk', $current_product_id) ) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) ) : // fără sfaturi de spălare pentru centură/bunion/fisiorest/norikshers/kidsnest/perna ortopedică ?>
+    <?php if ( ( ! ( function_exists('noriks_is_type') && ( noriks_is_type('ortopas', $current_product_id) || noriks_is_type('bunion', $current_product_id) || noriks_is_type('fisiorest', $current_product_id) || noriks_is_type('norikshers', $current_product_id) || noriks_is_type('kidsnest', $current_product_id) || noriks_is_type('ortopedski-jastuk', $current_product_id) ) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) ) : // fără sfaturi de spălare pentru centură/bunion/fisiorest/norikshers/kidsnest/perna ortopedică ?>
     <div class="accordion-item">
       <div class="accordion-header" onclick="toggleAccordion(this)">
         <h3><?php echo get_field("singlepp_acc_h_2","options"); ?></h3>

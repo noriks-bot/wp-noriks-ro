@@ -51,6 +51,8 @@ if ( function_exists( 'noriks_is_type' ) ) {
         get_template_part( 'template_parts/product-bottom/why-slabproof' );
     } elseif ( noriks_is_type( 'tradesman' ) ) {
         get_template_part( 'template_parts/product-bottom/why-tradesman' );
+    } elseif ( noriks_is_type( 'shiftclog' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-shiftclog' );
     } elseif ( noriks_is_type( 'slim' ) ) {
         get_template_part( 'template_parts/product-bottom/why-slim' );
     }
@@ -331,7 +333,7 @@ if (  has_term( array( 'majice', 'orto-majice', 'orto-majica-darila' ), 'product
       <!--<h4 style="" class="highlight"><?php echo get_field("singlepp_content_standard_reviews_t1","options"); ?></h4>-->
       <h1 style="color:black;     margin-bottom: 4px;">
 
-          <?php if ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nu sunteți singura care caută o linie netedă sub haine.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nu sunteți singurul ale cărui picioare abia așteaptă odihna după o tură întreagă în bocanci.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nu sunteți singurii cărora le ard tălpile după o tură întreagă în picioare.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>
+          <?php if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Nu sunteți singurii cărora le ard tălpile după o tură lungă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nu sunteți singura care caută o linie netedă sub haine.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nu sunteți singurul ale cărui picioare abia așteaptă odihna după o tură întreagă în bocanci.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nu sunteți singurii cărora le ard tălpile după o tură întreagă în picioare.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>
 
           
 
@@ -397,7 +399,7 @@ if (  has_term( array( 'majice', 'orto-majice', 'orto-majica-darila' ), 'product
 
 
           </h1>
-    <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Mii de femei poartă deja NORIKS Slim – lenjerie modelatoare care netezește silueta și rămâne la locul ei.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Mii de muncitori lucrează deja în șosetele NORIKS Tradesman – pernuță moale, călcâi întărit și bandă pentru arcadă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Mii de meseriași lucrează deja în șosetele NORIKS SlabProof – amortizare pe zone acolo unde pasul lovește cel mai tare, călcâi și degete întărite și picioare uscate toată tura.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Mii de bărbați poartă deja șosetele compresive NORIKS pentru picioare mai ușoare și mai puțin obosite – la muncă, în călătorii și la antrenament.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Mii de bărbați poartă deja boxerii NORIKS – confort care ține toată ziua.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Mii de oameni folosesc deja NORIKS NeckRelax pentru mai puțină durere și tensiune în gât – tracțiune, vibrație și căldură într-un singur dispozitiv.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Mii de oameni folosesc deja corectorul de halux NORIKS pentru mai puțină durere și o poziție mai corectă a degetului mare – acasă, la TV sau în timpul somnului.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Mii de oameni poartă deja centura ortopedică NORIKS pentru mai puțină durere și un spate mai stabil – la muncă, la ridicat greutăți și la statul îndelungat pe scaun.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Mii de femei folosesc deja benzile din silicon cu colagen NORIKS Hers pentru vizibil mai puține riduri și linii fine – simplu, în timp ce dorm.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Mii de bărbați poartă deja boxerii absorbanți NORIKS pentru uscăciune și încredere în sine – fără absorbante și fără scutece.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Mii de bărbați poartă deja tricoul compresiv NORIKS pentru un abdomen netezit, o postură mai bună și mai multă încredere.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Mii de părinți au înlocuit deja perna obișnuită cu NORIKS KidsNest – nopți mai liniștite, respirație pe nas și un somn cu adevărat odihnitor.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Mii de clienți folosesc deja perna ortopedică NORIKS ErgoSit pentru un stat pe scaun fără dureri de coccis, de spate și de șolduri – în mașină, la birou și acasă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Mii de oameni își răcesc deja vinul cu NORIKS WineCooler – o tijă din oțel inoxidabil cu turnător, fără frapieră cu gheață și fără vin diluat.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
+    <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Mii de clienți poartă deja saboții NORIKS ShiftClog – ușori, cu talpă moale și partea din față lată.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Mii de femei poartă deja NORIKS Slim – lenjerie modelatoare care netezește silueta și rămâne la locul ei.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Mii de muncitori lucrează deja în șosetele NORIKS Tradesman – pernuță moale, călcâi întărit și bandă pentru arcadă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Mii de meseriași lucrează deja în șosetele NORIKS SlabProof – amortizare pe zone acolo unde pasul lovește cel mai tare, călcâi și degete întărite și picioare uscate toată tura.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Mii de bărbați poartă deja șosetele compresive NORIKS pentru picioare mai ușoare și mai puțin obosite – la muncă, în călătorii și la antrenament.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Mii de bărbați poartă deja boxerii NORIKS – confort care ține toată ziua.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Mii de oameni folosesc deja NORIKS NeckRelax pentru mai puțină durere și tensiune în gât – tracțiune, vibrație și căldură într-un singur dispozitiv.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Mii de oameni folosesc deja corectorul de halux NORIKS pentru mai puțină durere și o poziție mai corectă a degetului mare – acasă, la TV sau în timpul somnului.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Mii de oameni poartă deja centura ortopedică NORIKS pentru mai puțină durere și un spate mai stabil – la muncă, la ridicat greutăți și la statul îndelungat pe scaun.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Mii de femei folosesc deja benzile din silicon cu colagen NORIKS Hers pentru vizibil mai puține riduri și linii fine – simplu, în timp ce dorm.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Mii de bărbați poartă deja boxerii absorbanți NORIKS pentru uscăciune și încredere în sine – fără absorbante și fără scutece.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Mii de bărbați poartă deja tricoul compresiv NORIKS pentru un abdomen netezit, o postură mai bună și mai multă încredere.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Mii de părinți au înlocuit deja perna obișnuită cu NORIKS KidsNest – nopți mai liniștite, respirație pe nas și un somn cu adevărat odihnitor.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Mii de clienți folosesc deja perna ortopedică NORIKS ErgoSit pentru un stat pe scaun fără dureri de coccis, de spate și de șolduri – în mașină, la birou și acasă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Mii de oameni își răcesc deja vinul cu NORIKS WineCooler – o tijă din oțel inoxidabil cu turnător, fără frapieră cu gheață și fără vin diluat.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
     </div>
   </section>
   </div>
@@ -502,6 +504,7 @@ if (  has_term( array( 'majice', 'orto-majice', 'orto-majica-darila' ), 'product
   if ( function_exists('noriks_is_type') && noriks_is_type('kneeheat') ) { $rv_fallback_title = 'NORIKS KneeHeat dispozitiv de încălzire și masaj pentru genunchi'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ) { $rv_fallback_title = 'NORIKS SlabProof™ Șosete de Lucru'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ) { $rv_fallback_title = 'Șosete de lucru NORIKS Tradesman'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ) { $rv_fallback_title = 'NORIKS ShiftClog | Saboți de lucru cu talpă moale'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('slim') ) { $rv_fallback_title = 'NORIKS Slim chiloți modelatori'; }
 
   // Include review pools (own pool per product group)
@@ -525,6 +528,8 @@ if ( function_exists('noriks_is_type') && noriks_is_type('snug') ) {
   include get_stylesheet_directory() . '/auto_reviews/RO_slabproof.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ) {
   include get_stylesheet_directory() . '/auto_reviews/RO_tradesman.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ) {
+  include get_stylesheet_directory() . '/auto_reviews/RO_shiftclog.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ) {
   include get_stylesheet_directory() . '/auto_reviews/RO_slim.php';
 } else
@@ -958,6 +963,7 @@ function assign_unique_avatars_first_n(array $reviews, array $avatar_pool, strin
         noriks_is_type('kneeheat') ||
         noriks_is_type('slabproof') ||
         noriks_is_type('tradesman') ||
+        noriks_is_type('shiftclog') ||
         noriks_is_type('slim')
   );
   // fotografije osoba: samo na odjeci (majice, bokserice, kompleti), ne na ortopedskim pomagalima
@@ -973,7 +979,7 @@ function assign_unique_avatars_first_n(array $reviews, array $avatar_pool, strin
     // Izdelki z lastnim imenom v karticah mnenj ne smejo dobiti nakljucnega izdelka iz kataloga.
   $rv_own_name = ( function_exists('noriks_is_type') && (
       noriks_is_type('cloud') || noriks_is_type('cloath') || noriks_is_type('hyd') || noriks_is_type('snug')
-   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('slim')
+   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('slim')
    || noriks_is_type('controlpro') || noriks_is_type('kidsnest') || noriks_is_type('ortopedski-jastuk')
    || noriks_is_type('bunion') || noriks_is_type('fisiorest') || noriks_is_type('ortopas')
    || noriks_is_type('norikshers') || noriks_is_type('kompresijske-nogavice') ) );
@@ -1781,6 +1787,26 @@ $slim_faq = array(
     'answer'    => 'Da, aveți <strong>30 de zile</strong> pentru returnarea banilor sau schimbarea mărimii. Este suficient un e-mail, fără formulare.'),
 );
 
+$is_shiftclog = ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') );
+$shiftclog_faq = array(
+  array('questioon' => 'Pentru cine sunt saboții NORIKS ShiftClog?',
+    'answer'    => 'Pentru toți cei care stau toată ziua în picioare – asistente medicale, îngrijitori, bucătari, ospătari, vânzători – dar și pentru purtat acasă, în grădină și la plimbare. Saboții sunt unisex.'),
+  array('questioon' => 'Ce mărime să aleg?',
+    'answer'    => 'După numărul dumneavoastră de încălțăminte (EU): XS 36–37, S 38–39, M 40–41, L 42–43, XL 44–45, 2XL 46–47. Sunteți între două mărimi? Alegeți mărimea mai mare.'),
+  array('questioon' => 'Sunt comozi pentru ture lungi?',
+    'answer'    => 'Da. Talpa groasă și moale și pernuța de la călcâi amortizează fiecare pas, iar fiind ușori, nu îi simțiți nici după o zi întreagă în picioare.'),
+  array('questioon' => 'Degetele au suficient loc?',
+    'answer'    => 'Da. Partea din față este lată, astfel încât degetele se pot răsfira natural – saboții nu strâng și nu apasă piciorul.'),
+  array('questioon' => 'Alunecă?',
+    'answer'    => 'Nu. Talpa are un profil antiderapant – pentru gresia din spital și bucătărie, dar și pentru aleile ude de afară.'),
+  array('questioon' => 'Cum se curăță?',
+    'answer'    => 'Pur și simplu ștergeți-i cu o cârpă umedă sau clătiți-i cu apă. Se usucă repede și se păstrează ușor curați.'),
+  array('questioon' => 'Ce culori există?',
+    'answer'    => 'Negru, bej și crem. Puteți comanda și mai multe perechi în culori diferite.'),
+  array('questioon' => 'Îi pot returna sau schimba?',
+    'answer'    => 'Da. Aveți 30 de zile pentru returnarea banilor. Livrarea este gratuită pentru comenzile de peste 350 lei, iar plata se face ramburs, la primirea coletului.'),
+);
+
 $is_tradesman = ( function_exists('noriks_is_type') && noriks_is_type('tradesman') );
 $tradesman_faq = array(
   array('questioon' => 'Din ce sunt făcute?',
@@ -1986,11 +2012,12 @@ $mamabelt_faq = array(
     'answer'    => 'Aveți 30 de zile pentru returnarea banilor. Livrarea este gratuită la comenzile de peste 350 lei, iar plata se face ramburs, la primirea coletului.'),
 );
 
-$faq_pick = function( $title, $list ) use ( $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_ortopas_faq, $ortopas_faq, $is_bunion_faq, $bunion_faq, $is_fisiorest_faq, $fisiorest_faq, $is_norikshers_page, $norikshers_faq, $is_leakboxers_faq, $leakboxers_faq, $is_kompmajice_faq, $kompmajice_faq, $is_kidsnest_faq, $kidsnest_faq, $is_jastuk_faq, $jastuk_faq, $is_kneefix_faq, $kneefix_faq ) {
+$faq_pick = function( $title, $list ) use ( $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_ortopas_faq, $ortopas_faq, $is_bunion_faq, $bunion_faq, $is_fisiorest_faq, $fisiorest_faq, $is_norikshers_page, $norikshers_faq, $is_leakboxers_faq, $leakboxers_faq, $is_kompmajice_faq, $kompmajice_faq, $is_kidsnest_faq, $kidsnest_faq, $is_jastuk_faq, $jastuk_faq, $is_kneefix_faq, $kneefix_faq ) {
   // Odporno na naslov sklopa: sprejme romunsko 'produs' in podedovano hrvasko 'proizvod'.
   $is_info = ( stripos( (string) $title, 'produs' ) !== false ) || ( stripos( (string) $title, 'proizvod' ) !== false );
   if ( $is_snug && $is_info ) { return $snug_faq; }
   if ( $is_kompwom && $is_info ) { return $kompwom_faq; }
+  if ( $is_shiftclog && $is_info ) { return $shiftclog_faq; }
   if ( $is_tradesman && $is_info ) { return $tradesman_faq; }
   if ( $is_slim && $is_info ) { return $slim_faq; }
   if ( $is_slabproof && $is_info ) { return $slabproof_faq; }
