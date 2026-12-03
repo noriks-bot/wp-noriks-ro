@@ -23,7 +23,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Făcuți pentru o zi întreagă în picioare</h2>
 <p>Spre deosebire de pantofii rigizi cu talpă tare, NORIKS ShiftClog <strong>urmează mișcarea naturală a piciorului</strong>. Talpa groasă și moale amortizează pasul, vârful lat lasă loc degetelor, iar talpa te ține în siguranță.</p>
-<p>✔ Talpă moale și amortizare la călcâi<br>✔ Doar strecori piciorul – fără șireturi<br>✔ Negru și bej, mărimi 36–47</p>
+<p>✔ Talpă moale și amortizare la călcâi<br>✔ Doar strecori piciorul – fără șireturi<br>✔ Negru și bej, mărimi 36–46</p>
 <p class="fis-exp-author"><strong>Privește de aproape</strong><br>Talpă, flexibilitate și culori.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Talpă moale</div><div class="fis-exp-role">Amortizare la călcâi</div></div></div>

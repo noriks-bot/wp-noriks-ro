@@ -819,7 +819,6 @@ $is_mixed_bundle = has_term( array( 'seturi', 'seturi-tricouri-si-boxeri', 'orto
             <table style="width:100%;border-collapse:collapse;font-size:14px;">
               <thead>
                 <tr style="background:#a9683f;color:#fff;">
-                  <th style="padding:9px 8px;text-align:left;">Mărime</th>
                   <th style="padding:9px 8px;text-align:left;">Număr pantof (EU)</th>
                 </tr>
               </thead>

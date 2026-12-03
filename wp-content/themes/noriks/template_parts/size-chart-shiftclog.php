@@ -7,7 +7,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 $noriks_st = array(
     'uvod'    => 'Alegeți mărimea după <strong>numărul de pantof (EU)</strong>. Saboții sunt unisex.',
-    'glava'   => array( 'Mărime', 'Număr pantof (EU)' ),
+    'glava'   => array( 'Număr pantof (EU)' ),
     'vrstice' => function_exists( 'noriks_shiftclog_sizes' ) ? noriks_shiftclog_sizes() : array(),
     'opomba'  => 'Sunteți între două mărimi? Luați-o pe cea mai mare.',
 );
