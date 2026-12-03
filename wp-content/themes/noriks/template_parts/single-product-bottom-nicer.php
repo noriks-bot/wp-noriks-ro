@@ -55,6 +55,18 @@ if ( function_exists( 'noriks_is_type' ) ) {
         get_template_part( 'template_parts/product-bottom/why-shiftclog' );
     } elseif ( noriks_is_type( 'shapeshorts' ) ) {
         get_template_part( 'template_parts/product-bottom/why-shapeshorts' );
+    } elseif ( noriks_is_type( 'tank' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-tank' );
+    } elseif ( noriks_is_type( 'utilitypants' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-utilitypants' );
+    } elseif ( noriks_is_type( 'puretitan' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-puretitan' );
+    } elseif ( noriks_is_type( 'gordura' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-gordura' );
+    } elseif ( noriks_is_type( 'leash' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-leash' );
+    } elseif ( noriks_is_type( 'kneesleeve' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-kneesleeve' );
     } elseif ( noriks_is_type( 'slim' ) ) {
         get_template_part( 'template_parts/product-bottom/why-slim' );
     }
@@ -335,7 +347,7 @@ if (  has_term( array( 'majice', 'orto-majice', 'orto-majica-darila' ), 'product
       <!--<h4 style="" class="highlight"><?php echo get_field("singlepp_content_standard_reviews_t1","options"); ?></h4>-->
       <h1 style="color:black;     margin-bottom: 4px;">
 
-          <?php if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Nu doar ție îți stau prost cămașa și tricoul din cauza burții.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Nu sunteți singurii cărora le ard tălpile după o tură lungă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nu sunteți singura care caută o linie netedă sub haine.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nu sunteți singurul ale cărui picioare abia așteaptă odihna după o tură întreagă în bocanci.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nu sunteți singurii cărora le ard tălpile după o tură întreagă în picioare.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>
+          <?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Nu sunteți singura care s-a săturat de bretele care intră în umeri.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Nu sunteți singurul care are nevoie de pantaloni de lucru care rezistă toată ziua.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Nu doar dumneavoastră v-ați săturat să frecați mâncarea arsă și să cumpărați o tigaie nouă la fiecare doi ani.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Nu sunteți singura care caută un body care nu se vede sub haine.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Nu doar dumneavoastră v-a căzut telefonul, l-ați uitat pe masă sau v-a dispărut în aglomerație.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Nu doar dumneavoastră vă doriți mai multă stabilitate în genunchi la antrenament.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Nu doar ție îți stau prost cămașa și tricoul din cauza burții.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Nu sunteți singurii cărora le ard tălpile după o tură lungă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nu sunteți singura care caută o linie netedă sub haine.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nu sunteți singurul ale cărui picioare abia așteaptă odihna după o tură întreagă în bocanci.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nu sunteți singurii cărora le ard tălpile după o tură întreagă în picioare.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>
 
           
 
@@ -401,7 +413,7 @@ if (  has_term( array( 'majice', 'orto-majice', 'orto-majica-darila' ), 'product
 
 
           </h1>
-    <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Mii de bărbați poartă deja NORIKS ShapeShorts – boxeri de compresie cu talie înaltă pentru o burtă mai plată sub haine.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Mii de clienți poartă deja saboții NORIKS ShiftClog – ușori, cu talpă moale și partea din față lată.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Mii de femei poartă deja NORIKS Slim – lenjerie modelatoare care netezește silueta și rămâne la locul ei.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Mii de muncitori lucrează deja în șosetele NORIKS Tradesman – pernuță moale, călcâi întărit și bandă pentru arcadă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Mii de meseriași lucrează deja în șosetele NORIKS SlabProof – amortizare pe zone acolo unde pasul lovește cel mai tare, călcâi și degete întărite și picioare uscate toată tura.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Mii de bărbați poartă deja șosetele compresive NORIKS pentru picioare mai ușoare și mai puțin obosite – la muncă, în călătorii și la antrenament.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Mii de bărbați poartă deja boxerii NORIKS – confort care ține toată ziua.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Mii de oameni folosesc deja NORIKS NeckRelax pentru mai puțină durere și tensiune în gât – tracțiune, vibrație și căldură într-un singur dispozitiv.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Mii de oameni folosesc deja corectorul de halux NORIKS pentru mai puțină durere și o poziție mai corectă a degetului mare – acasă, la TV sau în timpul somnului.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Mii de oameni poartă deja centura ortopedică NORIKS pentru mai puțină durere și un spate mai stabil – la muncă, la ridicat greutăți și la statul îndelungat pe scaun.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Mii de femei folosesc deja benzile din silicon cu colagen NORIKS Hers pentru vizibil mai puține riduri și linii fine – simplu, în timp ce dorm.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Mii de bărbați poartă deja boxerii absorbanți NORIKS pentru uscăciune și încredere în sine – fără absorbante și fără scutece.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Mii de bărbați poartă deja tricoul compresiv NORIKS pentru un abdomen netezit, o postură mai bună și mai multă încredere.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Mii de părinți au înlocuit deja perna obișnuită cu NORIKS KidsNest – nopți mai liniștite, respirație pe nas și un somn cu adevărat odihnitor.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Mii de clienți folosesc deja perna ortopedică NORIKS ErgoSit pentru un stat pe scaun fără dureri de coccis, de spate și de șolduri – în mașină, la birou și acasă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Mii de oameni își răcesc deja vinul cu NORIKS WineCooler – o tijă din oțel inoxidabil cu turnător, fără frapieră cu gheață și fără vin diluat.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
+    <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Mii de femei poartă deja maioul NORIKS Comfort – sutien încorporat fără sârmă, bretele late și moi și fără linii de sutien.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Mii de meseriași poartă deja NORIKS UtilityPants – elastici în 4 direcții, impermeabili și cu 10 buzunare pentru toată ziua de lucru.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Mii de clienți gătesc deja în tigaia NORIKS PureTitan – titan 100 % pur, fără strat antiaderent, cu o suprafață forjată pe care mâncarea nu se lipește.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Mii de cliente poartă deja NORIKS ShapeBody sub hainele de zi cu zi.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Mii de clienți poartă deja NORIKS Leash – telefonul rămâne prins de dumneavoastră, în oraș, la concert și pe apă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Mii de sportivi se antrenează deja cu genunchierele NORIKS KneeSleeve – compresie țintită, silicon antialunecare și tricot respirabil.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Mii de bărbați poartă deja NORIKS ShapeShorts – boxeri de compresie cu talie înaltă pentru o burtă mai plată sub haine.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Mii de clienți poartă deja saboții NORIKS ShiftClog – ușori, cu talpă moale și partea din față lată.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Mii de femei poartă deja NORIKS Slim – lenjerie modelatoare care netezește silueta și rămâne la locul ei.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Mii de muncitori lucrează deja în șosetele NORIKS Tradesman – pernuță moale, călcâi întărit și bandă pentru arcadă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Mii de meseriași lucrează deja în șosetele NORIKS SlabProof – amortizare pe zone acolo unde pasul lovește cel mai tare, călcâi și degete întărite și picioare uscate toată tura.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Mii de bărbați poartă deja șosetele compresive NORIKS pentru picioare mai ușoare și mai puțin obosite – la muncă, în călătorii și la antrenament.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Mii de bărbați poartă deja boxerii NORIKS – confort care ține toată ziua.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Mii de oameni folosesc deja NORIKS NeckRelax pentru mai puțină durere și tensiune în gât – tracțiune, vibrație și căldură într-un singur dispozitiv.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Mii de oameni folosesc deja corectorul de halux NORIKS pentru mai puțină durere și o poziție mai corectă a degetului mare – acasă, la TV sau în timpul somnului.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Mii de oameni poartă deja centura ortopedică NORIKS pentru mai puțină durere și un spate mai stabil – la muncă, la ridicat greutăți și la statul îndelungat pe scaun.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Mii de femei folosesc deja benzile din silicon cu colagen NORIKS Hers pentru vizibil mai puține riduri și linii fine – simplu, în timp ce dorm.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Mii de bărbați poartă deja boxerii absorbanți NORIKS pentru uscăciune și încredere în sine – fără absorbante și fără scutece.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Mii de bărbați poartă deja tricoul compresiv NORIKS pentru un abdomen netezit, o postură mai bună și mai multă încredere.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Mii de părinți au înlocuit deja perna obișnuită cu NORIKS KidsNest – nopți mai liniștite, respirație pe nas și un somn cu adevărat odihnitor.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Mii de clienți folosesc deja perna ortopedică NORIKS ErgoSit pentru un stat pe scaun fără dureri de coccis, de spate și de șolduri – în mașină, la birou și acasă.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Mii de oameni își răcesc deja vinul cu NORIKS WineCooler – o tijă din oțel inoxidabil cu turnător, fără frapieră cu gheață și fără vin diluat.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
     </div>
   </section>
   </div>
@@ -508,6 +520,12 @@ if (  has_term( array( 'majice', 'orto-majice', 'orto-majica-darila' ), 'product
   if ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ) { $rv_fallback_title = 'Șosete de lucru NORIKS Tradesman'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ) { $rv_fallback_title = 'NORIKS ShiftClog | Saboți de lucru cu talpă moale'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ) { $rv_fallback_title = 'NORIKS ShapeShorts | Boxeri de compresie cu talie înaltă pentru bărbați'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('tank') ) { $rv_fallback_title = 'NORIKS Comfort | Maiou cu sutien încorporat'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ) { $rv_fallback_title = 'NORIKS UtilityPants | Pantaloni de lucru elastici și impermeabili cu 10 buzunare'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ) { $rv_fallback_title = 'NORIKS PureTitan | Tigaie din titan 100 % pur'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('gordura') ) { $rv_fallback_title = 'NORIKS ShapeBody | Body modelator'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('leash') ) { $rv_fallback_title = 'NORIKS Leash | Șnur de siguranță retractabil pentru telefon, cu cablu din oțel'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ) { $rv_fallback_title = 'NORIKS KneeSleeve | Genunchiere de compresie pentru genunchi și picioare (pereche)'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('slim') ) { $rv_fallback_title = 'NORIKS Slim chiloți modelatori'; }
 
   // Include review pools (own pool per product group)
@@ -535,6 +553,18 @@ if ( function_exists('noriks_is_type') && noriks_is_type('snug') ) {
   include get_stylesheet_directory() . '/auto_reviews/RO_shiftclog.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ) {
   include get_stylesheet_directory() . '/auto_reviews/RO_shapeshorts.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('tank') ) {
+    include get_stylesheet_directory() . '/auto_reviews/RO_tank.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ) {
+    include get_stylesheet_directory() . '/auto_reviews/RO_utilitypants.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ) {
+    include get_stylesheet_directory() . '/auto_reviews/RO_puretitan.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ) {
+    include get_stylesheet_directory() . '/auto_reviews/RO_gordura.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ) {
+    include get_stylesheet_directory() . '/auto_reviews/RO_leash.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ) {
+    include get_stylesheet_directory() . '/auto_reviews/RO_kneesleeve.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ) {
   include get_stylesheet_directory() . '/auto_reviews/RO_slim.php';
 } else
@@ -970,6 +1000,12 @@ function assign_unique_avatars_first_n(array $reviews, array $avatar_pool, strin
         noriks_is_type('tradesman') ||
         noriks_is_type('shiftclog') ||
         noriks_is_type('shapeshorts') ||
+        noriks_is_type('tank') ||
+        noriks_is_type('utilitypants') ||
+        noriks_is_type('puretitan') ||
+        noriks_is_type('gordura') ||
+        noriks_is_type('leash') ||
+        noriks_is_type('kneesleeve') ||
         noriks_is_type('slim')
   );
   // fotografije osoba: samo na odjeci (majice, bokserice, kompleti), ne na ortopedskim pomagalima
@@ -985,7 +1021,7 @@ function assign_unique_avatars_first_n(array $reviews, array $avatar_pool, strin
     // Izdelki z lastnim imenom v karticah mnenj ne smejo dobiti nakljucnega izdelka iz kataloga.
   $rv_own_name = ( function_exists('noriks_is_type') && (
       noriks_is_type('cloud') || noriks_is_type('cloath') || noriks_is_type('hyd') || noriks_is_type('snug')
-   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('shapeshorts') || noriks_is_type('slim')
+   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('shapeshorts') || noriks_is_type('tank') || noriks_is_type('utilitypants') || noriks_is_type('puretitan') || noriks_is_type('gordura') || noriks_is_type('leash') || noriks_is_type('kneesleeve') || noriks_is_type('slim')
    || noriks_is_type('controlpro') || noriks_is_type('kidsnest') || noriks_is_type('ortopedski-jastuk')
    || noriks_is_type('bunion') || noriks_is_type('fisiorest') || noriks_is_type('ortopas')
    || noriks_is_type('norikshers') || noriks_is_type('kompresijske-nogavice') ) );
@@ -1793,6 +1829,126 @@ $slim_faq = array(
     'answer'    => 'Da, aveți <strong>30 de zile</strong> pentru returnarea banilor sau schimbarea mărimii. Este suficient un e-mail, fără formulare.'),
 );
 
+$is_p6_tank = ( function_exists('noriks_is_type') && noriks_is_type('tank') );
+$p6_tank_faq = array(
+  array('questioon' => 'Care sunt avantajele unui maiou cu sutien încorporat?',
+    'answer'    => 'Maioul are sutienul încorporat, așa că nu mai aveți nevoie de un sutien cu sârmă. Este moale, respirabil și netezește spatele fără linii vizibile de sutien – atât de comod, încât uitați că îl purtați.'),
+  array('questioon' => 'Chiar mă va susține sutienul încorporat?',
+    'answer'    => 'Da. Sutienul încorporat este făcut pentru o susținere reală toată ziua – nu este doar o bandă subțire. Rămâne la locul lui, ridică și susține fără să înțepe și fără să intre în piele.'),
+  array('questioon' => 'Ce mărime îmi trebuie?',
+    'answer'    => 'Alegeți mărimea în funcție de circumferința bustului: S 84 – 89 cm, M 89 – 97 cm, L 97 – 104 cm, XL 104 – 112 cm, 2XL 112 – 119 cm, 3XL 119 – 127 cm. Dacă sunteți între două mărimi, luați-o pe cea mai mare pentru o croială mai lejeră și pe cea mai mică pentru o susținere mai fermă.'),
+  array('questioon' => 'Bureții sunt cusuți sau se mișcă?',
+    'answer'    => 'Bureții sunt cusuți și nu alunecă – nici în timpul zilei, nici după spălare.'),
+  array('questioon' => 'Cum se spală?',
+    'answer'    => 'Spălați-l la mașină, la rece, pe un program delicat, și uscați-l întins pe orizontală sau pe umeraș. Evitați uscătorul, pentru ca materialul și sutienul încorporat să reziste mai mult.'),
+  array('questioon' => 'Ce culori există?',
+    'answer'    => 'Bej, negru și alb, în mărimi de la S la 3XL.'),
+  array('questioon' => 'Ce fac dacă nu mi se potrivește?',
+    'answer'    => 'Aveți 30 de zile pentru rambursarea banilor sau schimbarea mărimii. Livrarea este gratuită la comenzile de peste 350 lei, iar plata se face ramburs – abia când sosește coletul.'),
+);
+
+$is_p6_utilitypants = ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') );
+$p6_utilitypants_faq = array(
+  array('questioon' => 'Ce mărime să comand?',
+    'answer'    => 'Croiala este <strong>de la normală la îngustă</strong>. Dacă sunteți între două mărimi, <strong>vă recomandăm să comandați mărimea mai mare</strong>. Înainte de a cumpăra, consultați tabelul de mărimi: mărimi de la S (talie 78–82 cm) la 3XL (talie 102–107 cm).'),
+  array('questioon' => 'Sunt pantalonii cu adevărat impermeabili?',
+    'answer'    => 'Da. <strong>Softshellul</strong> ranforsat nu absoarbe apa ca pantalonii de lucru tradiționali din doc sau denim — apa pur și simplu alunecă de pe material, așa că rămâneți <strong>uscat și vă simțiți comod toată ziua</strong>, atât pe ploaie, cât și când stați în genunchi pe pământul ud.'),
+  array('questioon' => 'Câte buzunare au?',
+    'answer'    => '<strong>10 buzunare funcționale:</strong> 2 buzunare adânci sus în față, 2 buzunare laterale sigure pe coapse, cu fermoar, 2 buzunare pentru ruletă, cu arici, 2 buzunare la spate și 2 buzunare pentru șurubelniță sau foarfecă. În plus, au și <strong>o clemă pentru scule</strong> pe găica pentru curea.'),
+  array('questioon' => 'Sunt comozi pentru o zi întreagă de lucru?',
+    'answer'    => 'Da. Materialul <strong>se întinde în 4 direcții</strong> și se mișcă odată cu dumneavoastră, iar stratul respirabil care elimină umezeala împiedică acumularea transpirației — chiar și în zilele de lucru de 12 ore. Sunt ușori și comozi inclusiv la genunchi.'),
+  array('questioon' => 'Sunt suficient de rezistenți pentru șantier?',
+    'answer'    => 'Da. Sunt concepuți special pentru meseriași și pentru cei care lucrează în aer liber: au <strong>zonele solicitate ranforsate</strong>, <strong>genunchi dubli</strong> și <strong>material rip-stop rezistent la rupere</strong>. Stratul exterior Power-shell este flexibil și solid și previne urmele vizibile de uzură.'),
+  array('questioon' => 'Îi pot purta pe tot parcursul anului?',
+    'answer'    => 'Da. NORIKS UtilityPants sunt făcuți pentru <strong>toate cele 4 anotimpuri</strong>: în diminețile reci țin de cald, iar în timpul zilei nu se supraîncălzesc, datorită stratului respirabil care elimină umezeala.'),
+  array('questioon' => 'În ce culori și lungimi sunt disponibili?',
+    'answer'    => 'Sunt disponibili în <strong>2 culori: gri și negru</strong>. Vin într-o singură variantă de lungime; lungimea interioară a cracului crește odată cu mărimea — de la 76,2 cm (S) la 80,2 cm (3XL).'),
+  array('questioon' => 'Cât timp pot returna produsul?',
+    'answer'    => 'Aveți <strong>drept de retur în termen de 30 de zile</strong> de la primirea comenzii, dacă produsul este în ambalajul original și în stare nouă. Aveți nevoie de altă mărime? Scrieți-ne și vă ajutăm cu schimbul.'),
+  array('questioon' => 'Cât costă livrarea?',
+    'answer'    => '<strong>Livrare gratuită la comenzile de peste 350 lei.</strong> Plata se poate face și ramburs.'),
+);
+
+$is_p6_puretitan = ( function_exists('noriks_is_type') && noriks_is_type('puretitan') );
+$p6_puretitan_faq = array(
+  array('questioon' => 'Se lipește mâncarea de tigaie?',
+    'answer'    => 'Nu, și tocmai aceasta este diferența titanului pur. Spre deosebire de o tigaie obișnuită din inox, nu aveți nevoie de trucuri speciale și nici de o preîncălzire lungă – gătiți normal. Suprafața forjată din titan pur aderă în mod natural foarte puțin la alimente, fără niciun strat chimic.'),
+  array('questioon' => 'De ce titan și nu o tigaie clasică cu strat antiaderent?',
+    'answer'    => 'Stratul unei tigăi clasice se uzează și se cojește în timp, așa că trebuie să schimbați tigaia la fiecare câțiva ani. Tigaia din titan pur nu are strat antiaderent – nu conține PFAS, PTFE sau PFOA – așa că nu are ce să se uzeze sau să se cojească.'),
+  array('questioon' => 'Se potrivește cu plita mea?',
+    'answer'    => 'Da – cu toate plitele: inducție, gaz, plită electrică și vitroceramică. Fundul este din oțel inoxidabil feritic, deci funcționează și pe inducție, iar tigaia poate fi pusă și în cuptor până la 260 °C.'),
+  array('questioon' => 'Pot folosi ustensile din metal?',
+    'answer'    => 'Da. Puteți folosi spatule, teluri și clești din metal – tigaia nu are niciun strat care s-ar putea zgâria sau coji.'),
+  array('questioon' => 'Cum se curăță?',
+    'answer'    => 'Sunt suficiente apa caldă, puțin detergent și o singură trecere cu buretele. Pentru că nimic nu se lipește și nu se arde, curățarea durează câteva secunde. Tigaia poate fi spălată și la mașina de spălat vase.'),
+  array('questioon' => 'Ce mărime să aleg?',
+    'answer'    => '26 cm – pentru 1–2 persoane (3 ouă), ouă, legume și pește. 28 cm – cea mai versatilă alegere pentru 2–3 persoane (5 ouă). 30 cm – pentru familie și mese mai mari (8 ouă), fripturi și feluri complete.'),
+  array('questioon' => 'Se încălzește mânerul?',
+    'answer'    => 'Nu. Mânerul este făcut astfel încât să nu se supraîncălzească nici după un gătit mai lung. Mânerul poate fi și detașat – atunci tigăile se așază perfect una într-alta.'),
+  array('questioon' => 'O pot returna?',
+    'answer'    => 'Da. Aveți 30 de zile pentru rambursarea banilor. Livrarea este gratuită la comenzile de peste 350 lei, iar plata se face ramburs, când sosește coletul.'),
+);
+
+$is_p6_gordura = ( function_exists('noriks_is_type') && noriks_is_type('gordura') );
+$p6_gordura_faq = array(
+  array('questioon' => 'Ce este NORIKS ShapeBody?',
+    'answer'    => 'NORIKS ShapeBody este un body modelator dintr-o singură piesă, de la bretele până la cracii scurți. Se poartă ca prim strat, direct pe piele, sub rochie, fustă sau pantaloni.'),
+  array('questioon' => 'Pot purta propriul sutien cu body-ul?',
+    'answer'    => 'Da. Partea de sus a body-ului este deschisă și se termină imediat sub bust, așa că îl purtați cu sutienul pe care îl aveți deja — clasic, fără bretele sau sport. Sutienul îl puteți îmbrăca înainte sau după body.'),
+  array('questioon' => 'Cum se îmbracă și se închide body-ul?',
+    'answer'    => 'În față are o bandă cu un șir de copci, de la linia de sub bust până la partea de jos a abdomenului. Desfaceți copcile, intrați în craci, ridicați body-ul peste șolduri, treceți bretelele peste umeri și închideți copcile de jos în sus. Astfel îmbrăcați și dezbrăcați body-ul singură, fără ajutorul nimănui.'),
+  array('questioon' => 'Cum sunt bretelele și cracii?',
+    'answer'    => 'Bretelele sunt late și făcute din același material ca body-ul, așa că nu intră în umeri ca șnururile subțiri. Cracii scurți ajung până la mijlocul coapsei și se termină cu o margine din dantelă în culoarea body-ului.'),
+  array('questioon' => 'Se vede body-ul pe sub haine?',
+    'answer'    => 'Body-ul are o croială netedă, marginea de sus este dreaptă și trece pe sub bust, iar cracii se termină cu dantelă în loc de o margine groasă. Pentru haine deschise la culoare alegeți bej, iar pentru cele închise, negru.'),
+  array('questioon' => 'În ce culori este disponibil?',
+    'answer'    => 'NORIKS ShapeBody este disponibil în două culori: <strong>bej</strong> și <strong>negru</strong>. Ambele au aceeași croială, aceleași copci în față și aceeași margine din dantelă pe craci.'),
+  array('questioon' => 'Ce mărimi există?',
+    'answer'    => 'Este disponibil în șase mărimi: <strong>S, M, L, XL, 2XL și 3XL</strong>. Body-ul este croit să stea lipit de corp, iar copcile din față trebuie să se poată închide fără efort. Dacă sunteți între două mărimi, scrieți-ne înainte de a comanda.'),
+  array('questioon' => 'Ce fac dacă mărimea nu mi se potrivește?',
+    'answer'    => 'Aveți <strong>30 de zile pentru retur</strong>. Livrarea este gratuită peste 350 lei, iar plata se face ramburs — abia când vă sosește coletul.'),
+);
+
+$is_p6_leash = ( function_exists('noriks_is_type') && noriks_is_type('leash') );
+$p6_leash_faq = array(
+  array('questioon' => 'Poate un hoț să taie pur și simplu cablul?',
+    'answer'    => 'Cablul are miez din oțel, nu din material textil sau plastic. O smucitură sau o tăietură rapidă nu aduce nimic – de obicei, hoții renunță imediat ce simt rezistență.'),
+  array('questioon' => 'Îmi pot încărca telefonul în continuare?',
+    'answer'    => 'Încărcarea wireless și MagSafe funcționează cu plăcuța introdusă. Pentru încărcarea prin cablu, scoateți plăcuța în câteva secunde – fără adeziv și fără urme.'),
+  array('questioon' => 'Se potrivește cu telefonul și husa mea?',
+    'answer'    => 'Da. Plăcuța subțire încape între orice telefon și husă, iPhone sau Android, chiar și la husele de protecție groase. Dacă husa dumneavoastră se fixează pe telefon, șnurul funcționează.'),
+  array('questioon' => 'Se poate deschide carabiniera din greșeală?',
+    'answer'    => 'Nu. Carabiniera se închide cu filet, așa că nu se poate deschide în aglomerație, pe potecă sau la concert. Se deschide doar când o deșurubați.'),
+  array('questioon' => 'Cât de lung este cablul?',
+    'answer'    => 'Cablul din oțel se extinde până la 60 cm, aproximativ cât lungimea întregului braț, și se retrage singur.'),
+  array('questioon' => 'Pot desprinde telefonul când vreau?',
+    'answer'    => 'Da. Desprindeți cârligul de pe plăcuță dintr-o singură mișcare, iar când ieșiți din nou, îl prindeți la loc.'),
+  array('questioon' => 'Cât durează livrarea?',
+    'answer'    => 'Expediem comenzile rapid, iar livrarea este gratuită la comenzile de peste 350 lei. Plata se face ramburs, când sosește coletul.'),
+  array('questioon' => 'Ce fac dacă nu mi se potrivește?',
+    'answer'    => 'Aveți 30 de zile pentru rambursarea banilor – fără complicații și fără întrebări.'),
+);
+
+$is_p6_kneesleeve = ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') );
+$p6_kneesleeve_faq = array(
+  array('questioon' => 'La ce folosesc genunchierele de compresie?',
+    'answer'    => 'Genunchierele sunt făcute ca să vă mișcați cu mai multă încredere. Oferă o susținere suplimentară articulației în timpul activităților sportive sau după un efort intens, vă urmează mișcările și dau o senzație de stabilitate și confort sporit.'),
+  array('questioon' => 'Cum se folosesc?',
+    'answer'    => 'Purtați-le ca accesoriu în timpul activităților sportive – pentru susținere suplimentară la antrenament sau la un efort mai lung. Nu trebuie să le purtați permanent: trageți-le pe picior când doriți mai multă susținere și confort.'),
+  array('questioon' => 'Măsurile mele sunt între două mărimi. Pe care să o aleg?',
+    'answer'    => 'Recomandăm mărimea mai mică – astfel genunchierele se vor potrivi cel mai bine. Alegeți mărimea în funcție de circumferința coapsei în partea cea mai lată (S 35–45 cm, M 46–50 cm, L 51–57 cm, XL 58–63 cm, 2XL 64–69 cm, 3XL 70–75 cm).'),
+  array('questioon' => 'Le pot purta sub pantaloni sau blugi?',
+    'answer'    => 'Da, sub pantaloni sau blugi mai largi și comozi. Fiecare genunchieră are o grosime de numai 2 mm.'),
+  array('questioon' => 'Ce primesc în pachet?',
+    'answer'    => 'O pereche de genunchiere – pentru piciorul stâng și cel drept. Pentru un sprijin uniform, recomandăm purtarea în pereche.'),
+  array('questioon' => 'Cum se întrețin?',
+    'answer'    => 'Recomandăm spălarea de mână în apă rece, dar le puteți spăla și la mașină. Uscați-le întinse pe orizontală, la aer, pentru a-și păstra elasticitatea. A nu se călca, a nu se folosi înălbitor, a nu se curăța chimic.'),
+  array('questioon' => 'Ce culori există?',
+    'answer'    => 'Negru în mărimi de la S la 3XL și alb de la S la XL.'),
+  array('questioon' => 'Le pot returna?',
+    'answer'    => 'Da. Aveți 30 de zile pentru rambursarea banilor. Livrarea este gratuită la comenzile de peste 350 lei, iar plata se face ramburs, când sosește coletul.'),
+);
+
 $is_shapeshorts = ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') );
 $shapeshorts_faq = array(
   array('questioon' => 'Prin ce se deosebesc de lenjeria modelatoare obișnuită?',
@@ -2038,11 +2194,17 @@ $mamabelt_faq = array(
     'answer'    => 'Aveți 30 de zile pentru returnarea banilor. Livrarea este gratuită la comenzile de peste 350 lei, iar plata se face ramburs, la primirea coletului.'),
 );
 
-$faq_pick = function( $title, $list ) use ( $is_shapeshorts, $shapeshorts_faq, $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_ortopas_faq, $ortopas_faq, $is_bunion_faq, $bunion_faq, $is_fisiorest_faq, $fisiorest_faq, $is_norikshers_page, $norikshers_faq, $is_leakboxers_faq, $leakboxers_faq, $is_kompmajice_faq, $kompmajice_faq, $is_kidsnest_faq, $kidsnest_faq, $is_jastuk_faq, $jastuk_faq, $is_kneefix_faq, $kneefix_faq ) {
+$faq_pick = function( $title, $list ) use ( $is_p6_tank, $p6_tank_faq, $is_p6_utilitypants, $p6_utilitypants_faq, $is_p6_puretitan, $p6_puretitan_faq, $is_p6_gordura, $p6_gordura_faq, $is_p6_leash, $p6_leash_faq, $is_p6_kneesleeve, $p6_kneesleeve_faq, $is_shapeshorts, $shapeshorts_faq, $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_ortopas_faq, $ortopas_faq, $is_bunion_faq, $bunion_faq, $is_fisiorest_faq, $fisiorest_faq, $is_norikshers_page, $norikshers_faq, $is_leakboxers_faq, $leakboxers_faq, $is_kompmajice_faq, $kompmajice_faq, $is_kidsnest_faq, $kidsnest_faq, $is_jastuk_faq, $jastuk_faq, $is_kneefix_faq, $kneefix_faq ) {
   // Odporno na naslov sklopa: sprejme romunsko 'produs' in podedovano hrvasko 'proizvod'.
   $is_info = ( stripos( (string) $title, 'produs' ) !== false ) || ( stripos( (string) $title, 'proizvod' ) !== false );
   if ( $is_snug && $is_info ) { return $snug_faq; }
   if ( $is_kompwom && $is_info ) { return $kompwom_faq; }
+  if ( $is_p6_tank && $is_info ) { return $p6_tank_faq; }
+  if ( $is_p6_utilitypants && $is_info ) { return $p6_utilitypants_faq; }
+  if ( $is_p6_puretitan && $is_info ) { return $p6_puretitan_faq; }
+  if ( $is_p6_gordura && $is_info ) { return $p6_gordura_faq; }
+  if ( $is_p6_leash && $is_info ) { return $p6_leash_faq; }
+  if ( $is_p6_kneesleeve && $is_info ) { return $p6_kneesleeve_faq; }
   if ( $is_shapeshorts && $is_info ) { return $shapeshorts_faq; }
   if ( $is_shiftclog && $is_info ) { return $shiftclog_faq; }
   if ( $is_tradesman && $is_info ) { return $tradesman_faq; }
