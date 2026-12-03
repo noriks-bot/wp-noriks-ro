@@ -1828,7 +1828,7 @@ $shiftclog_faq = array(
   array('questioon' => 'Cum se curăță?',
     'answer'    => 'Pur și simplu ștergeți-i cu o cârpă umedă sau clătiți-i cu apă. Se usucă repede și se păstrează ușor curați.'),
   array('questioon' => 'Ce culori există?',
-    'answer'    => 'Negru, bej și crem. Puteți comanda și mai multe perechi în culori diferite.'),
+    'answer'    => 'Negru și bej. Puteți comanda și mai multe perechi în culori diferite.'),
   array('questioon' => 'Îi pot returna sau schimba?',
     'answer'    => 'Da. Aveți 30 de zile pentru returnarea banilor. Livrarea este gratuită pentru comenzile de peste 350 lei, iar plata se face ramburs, la primirea coletului.'),
 );

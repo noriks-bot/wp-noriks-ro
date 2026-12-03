@@ -23,18 +23,18 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Făcuți pentru o zi întreagă în picioare</h2>
 <p>Spre deosebire de pantofii rigizi cu talpă tare, NORIKS ShiftClog <strong>urmează mișcarea naturală a piciorului</strong>. Talpa groasă și moale amortizează pasul, vârful lat lasă loc degetelor, iar talpa te ține în siguranță.</p>
-<p>✔ Talpă moale și amortizare la călcâi<br>✔ Doar strecori piciorul – fără șireturi<br>✔ Negru, bej și crem, mărimi 36–47</p>
+<p>✔ Talpă moale și amortizare la călcâi<br>✔ Doar strecori piciorul – fără șireturi<br>✔ Negru și bej, mărimi 36–47</p>
 <p class="fis-exp-author"><strong>Privește de aproape</strong><br>Talpă, flexibilitate și culori.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Talpă moale</div><div class="fis-exp-role">Amortizare la călcâi</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-flex.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Flexibili</div><div class="fis-exp-role">Urmează fiecare pas</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Trei culori</div><div class="fis-exp-role">Negru, bej și crem</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors-crna-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Două culori</div><div class="fis-exp-role">Negru și bej</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Unde să-i porți</p><h2 class="fis-h2 fis-center">În bucătărie, pe podea udă și în grădină</h2><div class="fis-thermo-grid">
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-chef.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Toată tura în bucătărie</div></div>
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-wet.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Sigur pe podea udă</div></div>
-<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Acasă și în grădină</div></div>
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Acasă și în grădină</div></div>
 </div></div></section>
 
 <section class="fis-upg"><div class="fis-wrap"><h2 class="fis-h2 fis-center">Detalii care fac diferența</h2><div class="fis-upg-grid">
@@ -46,7 +46,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Curați într-un minut</h2><p>Clătește-i sub jet de apă sau șterge-i cu o lavetă umedă – și sunt gata pentru următoarea tură.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-rinse.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ALEGERE AVANTAJOASĂ</p><h2 class="fis-h2">O pereche pentru serviciu, una pentru casă, una pentru grădină</h2><p>O pereche costă <span data-price="1">251,99 lei</span>. Pachetul de 3 perechi costă <span data-price="3">535,99 lei</span>, adică doar <span data-price="3-unit">178,66 lei</span> pe pereche. Cu 30 de zile pentru returnarea banilor sau schimbarea mărimii.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para-crna-bez.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ALEGERE AVANTAJOASĂ</p><h2 class="fis-h2">O pereche pentru serviciu, una pentru casă, una pentru grădină</h2><p>O pereche costă <span data-price="1">251,99 lei</span>. Pachetul de 3 perechi costă <span data-price="3">535,99 lei</span>, adică doar <span data-price="3-unit">178,66 lei</span> pe pereche. Cu 30 de zile pentru returnarea banilor sau schimbarea mărimii.</p></div></div></section>
 
 <style>
 /* 2) Video hero */
