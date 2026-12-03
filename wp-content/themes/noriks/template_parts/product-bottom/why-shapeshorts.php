@@ -24,12 +24,12 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Compresie unde trebuie</h2>
 <p>Talia înaltă elastică cu ranforsări susține burta și talia, iar croiala <strong>ridică fesierii și susține coapsele</strong>. Hainele cad mai drept, iar tu arăți mai îngrijit – fără strângere incomodă.</p>
-<p>✔ Burtă mai plată, talie mai îngrijită<br>✔ Deschidere în față<br>✔ Negru și alb, 5 mărimi</p>
-<p class="fis-exp-author"><strong>Privește de aproape</strong><br>Croială, talie și culori.</p></div>
+<p>✔ Burtă mai plată, talie mai îngrijită<br>✔ Deschidere în față<br>✔ Culoare neagră, 7 mărimi: S–4XL</p>
+<p class="fis-exp-author"><strong>Privește de aproape</strong><br>Croială, talie și material.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Talie înaltă</div><div class="fis-exp-role">Ranforsări, nu se rulează</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Material elastic</div><div class="fis-exp-role">Urmează fiecare mișcare</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Negru și alb</div><div class="fis-exp-role">Pentru haine închise și deschise</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-hero.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Culoare neagră</div><div class="fis-exp-role">Nu se văd sub haine</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">La orice ținută</p><h2 class="fis-h2 fis-center">Sub tricoul polo, la birou și la costum</h2><div class="fis-thermo-grid">
@@ -45,9 +45,9 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 <div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nss . 'ikona-4.svg' ); ?>"><div class="fis-upg-title">Deschidere în față</div><p class="fis-upg-text">Practic toată ziua.</p></div>
 </div></div></section>
 
-<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Îngrijire ușoară</h2><p>Spală-i la mașină la rece, fără înălbitor și balsam. Usucă-i la aer – materialul își păstrează mai mult compresia.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-dry.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
+<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Îngrijire ușoară</h2><p>Spală-i la mașină la rece, fără înălbitor și balsam. Usucă-i la aer – materialul își păstrează mai mult compresia.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nss . 'noriks-shapeshorts-3-kosi.jpg' ); ?>" alt="NORIKS ShapeShorts" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">ALEGERE AVANTAJOASĂ</p><h2 class="fis-h2">Două perechi negre și una albă</h2><p>O pereche costă <span data-price="1">157,99 lei</span>. Pachetul de 3 bucăți costă <span data-price="3">330,99 lei</span>, adică doar <span data-price="3-unit">110,33 lei</span> pe bucată. Cu 30 de zile pentru returnarea banilor sau schimbarea mărimii.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div><div class="fis-row2-copy"><p class="fis-eyebrow">ALEGERE AVANTAJOASĂ</p><h2 class="fis-h2">Trei bucăți la un preț mai mic</h2><p>O pereche costă <span data-price="1">157,99 lei</span>. Pachetul de 3 bucăți costă <span data-price="3">330,99 lei</span>, adică doar <span data-price="3-unit">110,33 lei</span> pe bucată. Cu 30 de zile pentru returnarea banilor sau schimbarea mărimii.</p></div></div></section>
 
 <style>
 /* 2) Video hero */

@@ -167,7 +167,7 @@ function noriks_manuals_list() {
         ),
         array(
             'file'  => 'noriks-shapeshorts.pdf',
-            'sku'   => 'NORIKS-SHORTS-2',
+            'sku'   => array( 'NORIKS-SHAPE', 'NORIKS-SHORTS-2' ),
             'title' => 'NORIKS ShapeShorts — boxeri de compresie cu talie înaltă pentru bărbați',
             'sub'   => 'Compresie țintită pe talie și abdomen, talie înaltă cu ranforsări, material fără cusături.',
         ),
