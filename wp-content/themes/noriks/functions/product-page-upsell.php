@@ -82,18 +82,20 @@ function noriks_pp_upsell_id_by_sku( $sku, $fallback = 0 ) {
 
 function noriks_pp_upsell_config() {
 	return apply_filters( 'noriks_pp_upsell_config', array(
-		// 9.12.2026 (Dejan): spet 4x crne bokserice, kot pred 20.11. (vmes: 2x SlabProof nogavice, NORIKS-SLABPROOF).
-		// Po SKU, ne po ID; 2781 = crne bokserice na tem trgu.
-		'product_id' => noriks_pp_upsell_id_by_sku( 'NORIKS-BOXERS-BLACK', 2781 ),
-		'qty'        => 4,                       // vedno 4 kosi, iste velikosti
-		'total'      => 99.99,                   // cena za vse 4 kose
-		'title'      => '4x Boxeri Negri',
-		'desc'       => 'Respirabili și moi — adaugă-i la comandă cu %s%% reducere.', // %s = izracunani popust
+		// 20.11.2026: bokserice umaknjene -> 2 para SlabProof carapa (jednostavan proizvod,
+		// velicina iz atributa proizvoda). Bokserice su bile: 2781, 4x, 99.99, NORIKS-BOX-BLACK-4-PACK-UPSELL.
+		// Po SKU, ne po ID (rezerva = ID na tem trgu: 20585).
+		'product_id' => noriks_pp_upsell_id_by_sku( 'NORIKS-SLABPROOF', 20585 ), // SlabProof carape (jednostavan proizvod)
+		'qty'        => 2,                       // uvijek 2 para, iste velicine
+		'total'      => 49.99,                   // cijena za oba para
+		'title'      => '2x Șosete negre de iarnă',
+		'desc'       => 'Călduroase și comode — adaugă-le la comandă cu %s%% reducere.', // %s = izracunati popust
 		'size_attr'  => 'Mărime',
-		'aria'       => 'Mărime boxeri',
-		'sku'        => 'NORIKS-BOX-BLACK-4-PACK-UPSELL',
-		'image'      => get_template_directory_uri() . '/img/upsell/upsell-4x-crne.png',
-		'badge'      => false,
+		'aria'       => 'Mărime șosete',
+		// Interna oznaka paketa (SKU konvencija kao kod bundle proizvoda + UPSELL na kraju).
+		'sku'        => 'NORIKS-SLABPROOF-2-PACK-UPSELL',
+		'image'      => get_template_directory_uri() . '/img/upsell/upsell-2x-slabproof-carape.webp', // 2 para (slika iz galerije izdelka)
+		'badge'      => true, // okrugla znacka s popustom na slici
 	) );
 }
 
