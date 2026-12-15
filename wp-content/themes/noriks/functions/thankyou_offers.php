@@ -20,7 +20,7 @@ define( 'NORIKS_TY2_OPTION', 'noriks_ty2_offers_v2' );
 /** Privzete cene po komadu po SKU (veljajo, ce v adminu cena po komadu ni vpisana). */
 function noriks_ty2_default_unit_prices() {
     return array(
-        'NORIKS-SHIRTS-ORTO' => 39.99,
+        'NORIKS-SHIRTS-ORTO' => 24.99,
         'NORIKS-KOMPSFIT'    => 52.99,
         'NORIKS-SLIM'        => 78.99,   // +1 Slim v koraku 1: priblizno 50 % akcijske cene
         // priblizno 50 % akcijske cene, zaokrozeno navzdol
@@ -38,7 +38,7 @@ function noriks_ty2_default_unit_prices() {
  */
 function noriks_ty2_default_pack_prices() {
     return array(
-        'NORIKS-SHIRTS-ORTO' => array( 1 => 39.99, 3 => 99.99, 6 => 174.99 ),
+        'NORIKS-SHIRTS-ORTO' => array( 1 => 24.99, 3 => 64.99, 6 => 114.99 ),
     );
 }
 
@@ -69,8 +69,8 @@ function noriks_ty2_default_offers() {
         array( 'uid' => 'kneefix1',  'sku' => 'NORIKS-KNEEFIX',  'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x Orteză pentru genunchi KneeFix', 'img' => '' ),
         array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Negru', 'cat' => '', 'label' => '3x Tricouri negre', 'img' => 'sku:NORIKS-ALL-BLACK-3-PACK' ),
         array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Negru', 'cat' => '', 'label' => '6x Tricouri negre', 'img' => 'sku:NORIKS-ALL-BLACK-6-PACK' ),
-        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Negru, Gri, Alb', 'cat' => '', 'label' => '3x Tricouri în culori diferite', 'img' => 'sku:NORIKS-MONOCHROME-3-PACK' ),
-        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Negru, Gri, Bleumarin, Verde, Bej, Alb', 'cat' => '', 'label' => '6x Tricouri în culori diferite', 'img' => 'everyday-6X.jpg' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Negru, Bleumarin, Verde', 'cat' => '', 'label' => '3x Tricouri în culori diferite', 'img' => 'https://noriks.com/hr/wp-content/uploads/2026/12/ty-majice-mix-3x.jpg' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Verde, Bleumarin, Negru', 'cat' => '', 'label' => '6x Tricouri în culori diferite', 'img' => 'https://noriks.com/hr/wp-content/uploads/2026/12/ty-majice-mix-6x.jpg' ),
         array( 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 1, 'color' => 'Negru', 'cat' => '', 'label' => '1x Tricou compresiv FIT negru', 'img' => '' ),
         array( 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 3, 'color' => 'Negru', 'cat' => '', 'label' => '3x Tricouri compresive FIT negre', 'img' => '' )
     );
@@ -503,7 +503,7 @@ function noriks_ty2_bf_kompsfit_cards( $order ) {
 /** Vrstice koraka 2 za preizkus: 1x crna majica + crne majice naprej, brez KOMPSFIT. */
 function noriks_ty2_bf_kompsfit_vrstice( $rows, $order ) {
     if ( ! noriks_ty2_bf_kompsfit_aktiven( $order ) ) { return $rows; }
-    $crne = array( array( 'uid' => 'bfmajica1', 'active' => 1, 'sku' => 'NORIKS-ONE-BLACK', 'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x Tricou Negru', 'img' => 'https://noriks.com/hr/wp-content/uploads/2025/09/black-1.jpg', 'unit' => '', 'price' => 39.99 ) );   // ista enojna crna majica in cena kot v koraku 1
+    $crne = array( array( 'uid' => 'bfmajica1', 'active' => 1, 'sku' => 'NORIKS-ONE-BLACK', 'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x Tricou Negru', 'img' => 'https://noriks.com/hr/wp-content/uploads/2025/09/black-1.jpg', 'unit' => '', 'price' => 24.99 ) );   // ista enojna crna majica in cena kot v koraku 1
     $ostale = array();
     foreach ( $rows as $r ) {
         $sku = strtoupper( (string) ( $r['sku'] ?? '' ) );

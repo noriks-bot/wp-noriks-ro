@@ -365,7 +365,7 @@ function noriks_handle_add_upsell() {
     if ( ! $variation_id || (int) wp_get_post_parent_id( $variation_id ) !== $product_id ) {
         wp_send_json_error( 'Variantă nevalidă' );
     }
-    $qty_prices = array( 1 => 39.99, 3 => 99.99, 6 => 174.99 );
+    $qty_prices = array( 1 => 24.99, 3 => 64.99, 6 => 114.99 );
     if ( ! isset( $qty_prices[ $quantity ] ) ) {
         wp_send_json_error( 'Cantitate nevalidă' );
     }

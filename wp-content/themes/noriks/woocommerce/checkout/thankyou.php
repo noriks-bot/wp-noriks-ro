@@ -47,7 +47,7 @@ if ( $s1_cards ) {
 } else {
     $upsell_product_id = 250; // Crna majica (variable)
     $upsell_name       = 'Tricouri Negre';
-    $upsell_qty_prices = array( 1 => 39.99, 3 => 99.99, 6 => 174.99 );
+    $upsell_qty_prices = array( 1 => 24.99, 3 => 64.99, 6 => 114.99 );
     $upsell_qty_names  = array( 1 => '1x Tricou Negru', 3 => '3x Tricouri Negre', 6 => '6x Tricouri Negre' );
     $upsell_qty_images = array(
         1 => 'https://noriks.com/hr/wp-content/uploads/2025/09/black-1.jpg',
