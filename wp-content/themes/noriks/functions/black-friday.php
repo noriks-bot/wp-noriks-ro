@@ -16,6 +16,7 @@
  *   /christmas-boxers/        enojne bokserice po eni ceni za kos (9. 12. 2026)
  *   /christmas-boxers-packs/  paketi bokseric z bozicnim znizanjem (9. 12. 2026)
  *   /christmas-sets/          kompleti majice + bokserice z bozicnim znizanjem (9. 12. 2026)
+ *   /new-year-top9/, /new-year-all/  novoletni kopiji /christmas-top9/ in /christmas/ (21. 12. 2026)
  *
  * Po vzoru fitocanin.com/pages/black-friday-2026: temen hero, tekoci trak, kartice
  * z redno ceno, BF popustom in koncno ceno. Cen NE spreminjamo — stran prikaze
@@ -63,6 +64,9 @@ function noriks_bf_strani() {
         'new-year-shirts'   => array( 'naslov' => 'Reduceri de Anul Nou Shirts', 'tip' => 'majice', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 50, 'popust_kosi' => array( 3 => 56, 6 => 62, 9 => 65, 12 => 67, 15 => 70 ) ),
         'new-year-tees'     => array( 'naslov' => 'Reduceri de Anul Nou Tees', 'tip' => 'enojne', 'slog' => 'zvezde', 'dogodek' => 'ny', 'kos' => 24.99 ),
         'new-year-sets'     => array( 'naslov' => 'Reduceri de Anul Nou Sets', 'tip' => 'kompleti', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 50 ),
+        // 21. 12. 2026 (Dejan): novoletni kopiji strani /christmas-top9/ in /christmas/ — isti izdelki, vrstni red, cene in kartice kot na bozicnih; novoleten videz, besedila brez daril in bozica [novoletna-top9-all 2026-12-21]
+        'new-year-top9'     => array( 'naslov' => 'Reduceri de Anul Nou Top 9', 'tip' => 'top9', 'slog' => 'zvezde', 'dogodek' => 'ny' ),
+        'new-year-all'      => array( 'naslov' => 'Reduceri de Anul Nou', 'tip' => 'vse', 'slog' => 'zvezde', 'dogodek' => 'ny' ),
         'xmas'              => array( 'naslov' => 'Oferte de Crăciun', 'tip' => 'novi', 'slog' => 'sneg', 'dogodek' => 'bo' ),
         'xmas-basics'       => array( 'naslov' => 'Oferte de Crăciun Basics', 'tip' => 'oblacila', 'slog' => 'jelka', 'dogodek' => 'bo' ),
         'xmas-combo'        => array( 'naslov' => 'Oferte de Crăciun Combo', 'tip' => 'kombo', 'slog' => 'bordo', 'dogodek' => 'bo' ),
@@ -160,7 +164,8 @@ function noriks_bf_novoleto() {
         'o2'         => 'ANUL NOU',
         'ime'        => 'REDUCERI DE ANUL NOU',
         'h1'         => 'REDUCERI DE ANUL NOU – PÂNĂ LA {P} REDUCERE!',
-        'sub'        => 'Ultimele prețuri din acest an – tricouri și seturi la cele mai mici prețuri.',
+        'sub'        => 'Cele mai vândute produse ale noastre la prețuri de Anul Nou – într-un singur loc.',   // stran new-year-all [novoletna-top9-all 2026-12-21]
+        'sub_top'    => 'Cele mai vândute nouă produse la prețuri de Anul Nou.',
         'gumb_hero'  => 'VEZI OFERTELE',
         'trak_p'     => 'PÂNĂ LA {P} REDUCERE',
         'sek_a'      => 'CELE MAI BUNE OFERTE',
@@ -176,7 +181,8 @@ function noriks_bf_skus() {
     $skus = array( 'NORIKS-KOMPSFIT', 'NORIKS-KNEEFIX', 'NORIKS-KIDSNEST', 'NORIKS-ORTOPAS', 'NORIKS-KOMZIPS', 'NORIKS-FISIOREST', 'NORIKS-CLOATH', 'NORIKS-BUNION', 'NORIKS-CONTROLPRO', 'NORIKS-PAL', 'NORIKS-SLIM', 'NORIKS-RED', 'NORIKS-ERGOSIT', 'NORIKS-SNUG', 'NORIKS-CLOUD', 'NORIKS-KNEEHEAT', 'NORIKS-SLABPROOF', 'NORIKS-HYD', 'NORIKS-BOWL', 'NORIKS-SLIM-2', 'NORIKS-WINECOOLER', 'NORIKS-KOMPWOM', 'NORIKS-PREGNANCY', 'NORIKS-NORIKSHERS' );
     // 7. 12. 2026 (Dejan): na bozicnih straneh (christmas*, xmas*) ni izdelkov CLOUD, HERS in FIT Woman [bozic-brez-3 2026-12-07]
     $stran = noriks_bf_stran();
-    if ( isset( $stran['dogodek'] ) && 'bo' === $stran['dogodek'] ) {
+    // novoletni kopiji (new-year-top9, new-year-all) imata isti izbor kot bozicne strani [novoletna-top9-all 2026-12-21]
+    if ( isset( $stran['dogodek'] ) && in_array( $stran['dogodek'], array( 'bo', 'ny' ), true ) ) {
         $skus = array_values( array_diff( $skus, array( 'NORIKS-CLOUD', 'NORIKS-NORIKSHERS', 'NORIKS-KOMPWOM' ) ) );
     }
     return $skus;
