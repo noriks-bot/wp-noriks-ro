@@ -35,3 +35,11 @@ if ( ! function_exists( 'noriks_fix_days' ) ) {
         return $txt;
     }
 }
+
+if ( ! function_exists( 'noriks_ro_icon_text' ) ) {
+    /** V ACF nastavitvi singlepp_icon_t2 je na RO ostal hrvaski napis (Dejan, 23. 12. 2026). */
+    function noriks_ro_icon_text( $txt ) {
+        if ( ! is_string( $txt ) ) { return $txt; }
+        return str_replace( 'Pristaje bez stezanja', 'Se potrivește fără să strângă', $txt );
+    }
+}

@@ -249,7 +249,7 @@ $is_mixed_bundle = has_term( array( 'seturi', 'seturi-tricouri-si-boxeri', 'orto
     </div>
     <div class="feature-card">
       <img src="<?php echo get_field("singlepp_icon_img2","option"); ?>" alt="Hides Dad Bod">
-      <p><?php echo get_field("singlepp_icon_t2","option"); ?></p>
+      <p><?php echo noriks_ro_icon_text( get_field("singlepp_icon_t2","option") ); ?></p>
     </div>
     <div class="feature-card">
       <img src="<?php echo get_field("singlepp_icon_img3","option"); ?>" alt="Breathes">
